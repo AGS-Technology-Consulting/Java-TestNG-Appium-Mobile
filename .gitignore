@@ -1,0 +1,16 @@
+target/
+*.class
+.idea/
+*.iml
+.DS_Store
+allure-results/
+allure-report/
+test-output/
+screenshots/*.png
+logs/*.log
+apps/*.apk
+apps/*.ipa
+apps/*.app
+apps/*.zip
+.allure/
+screenshots/
